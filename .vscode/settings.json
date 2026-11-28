@@ -1,0 +1,14 @@
+{
+    "java.compile.nullAnalysis.mode": "disabled",
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.import.maven.enabled": true,
+    "java.import.generatesMetadataFilesAtProjectRoot": false,
+    "java.project.sourcePaths": [
+        "student-mark-management/backend/src/main/java",
+        "student-mark-management/backend/src/test/java"
+    ],
+    "liveServer.settings.port": 5500,
+    "liveServer.settings.file": "index.html",
+    "liveServer.settings.donotShowInfoMsg": true,
+    "task.allowAutomaticTasks": "on"
+}

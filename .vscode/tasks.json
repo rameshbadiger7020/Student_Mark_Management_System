@@ -1,0 +1,22 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start Backend (Silent)",
+      "type": "shell",
+      "command": "wscript.exe \"c:\\Users\\ramesh\\OneDrive\\Documents\\sp mini project\\Launch-Backend-Silent.vbs\"",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "runOptions": {
+        "runOn": "folderOpen"
+      },
+      "presentation": {
+        "reveal": "silent",
+        "panel": "shared",
+        "showReuseMessage": false
+      }
+    }
+  ]
+}

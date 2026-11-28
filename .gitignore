@@ -1,0 +1,24 @@
+# Compiled Java / Maven build outputs
+**/target/
+*.jar
+*.war
+*.ear
+*.class
+
+# Node / Frontend build outputs
+**/node_modules/
+**/dist/
+.vite/
+
+# Logs and temporary files
+*.log
+backend_error.log
+
+# IDE / OS files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db
