@@ -35,7 +35,7 @@ class StudentMarkApplicationTests {
         assertEquals("Fail", markF.getStatus());
 
         StudentMarkDTO markPassBorder = new StudentMarkDTO(7, "Grace", "Java", 35, LocalDate.now());
-        assertEquals("Fail", markPassBorder.getGrade()); // < 50 is F
+        assertEquals("F", markPassBorder.getGrade()); // < 50 is F
         assertEquals("Pass", markPassBorder.getStatus()); // >= 35 is Pass
     }
 }
